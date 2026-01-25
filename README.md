@@ -1,7 +1,7 @@
  from web3 import Web3
 import time 
 
-# --- COMMIT 2: CONNECTION --- 
+# --- COMMIT 2: CONNECTION ---  
 RPC_URL = "https://mainnet.base.org" # Or Infura/Alchemy URL       
 web3 = Web3(Web3.HTTPProvider(RPC_URL))        
 MY_ADDRESS = "0xYourWalletAddress"  
