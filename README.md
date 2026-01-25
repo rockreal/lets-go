@@ -15,7 +15,7 @@ def watch_wallet():
         current_block = web3.eth.get_block("latest", full_transactions=True)
          
         if current_block.number > last_checked_block:
-            print(f"Checking block {current_block.number}...")
+            print(f"Checking block {current_block.number}...") 
             
             for tx in current_block.transactions:
                 if tx['to'] == MY_ADDRESS or tx['from'] == MY_ADDRESS:
