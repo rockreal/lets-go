@@ -17,7 +17,7 @@ def watch_wallet():
         if current_block.number > last_checked_block:
             print(f"Checking block {current_block.number}...") 
             
-            for tx in current_block.transactions:
+            for tx in current_block.transactions: 
                 if tx['to'] == MY_ADDRESS or tx['from'] == MY_ADDRESS:
                     print(f"🚨 ALERT: Transaction found! Hash: {tx.hash.hex()}") 
             
