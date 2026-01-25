@@ -5,7 +5,7 @@ import time
 RPC_URL = "https://mainnet.base.org" # Or Infura/Alchemy URL
 web3 = Web3(Web3.HTTPProvider(RPC_URL))  
 MY_ADDRESS = "0xYourWalletAddress" 
-  
+   
 # --- COMMIT 3 & 4: WATCHER LOGIC ---    
 def watch_wallet():    
     last_checked_block = web3.eth.block_numberb  
