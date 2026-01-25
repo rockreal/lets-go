@@ -13,7 +13,7 @@ def watch_wallet():
       
     while True:  
         current_block = web3.eth.get_block("latest", full_transactions=True) 
-         
+          
         if current_block.number > last_checked_block:
             print(f"Checking block {current_block.number}...")  
             
